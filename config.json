@@ -9,7 +9,7 @@
   "reranker_batch_size": 64,
   "generator_batch_size": 4,
   "generator_max_input_tokens": 6144,
-  "generator_max_new_tokens": 384,
+  "generator_max_new_tokens": 512,
   "save_every": 25
 }
 
