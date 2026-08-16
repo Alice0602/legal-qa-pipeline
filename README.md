@@ -1,6 +1,4 @@
-# Legal QA pipeline — Colab A100
-
-Pipeline dùng duy nhất các model nằm trong danh sách DSC@UIT 2026:
+Pipeline dùng duy nhất 
 
 - Embedding: `BAAI/bge-m3`
 - Reranker: `BAAI/bge-reranker-v2-m3`
