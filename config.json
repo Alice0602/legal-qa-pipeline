@@ -1,0 +1,15 @@
+{
+  "embedding_model": "BAAI/bge-m3",
+  "reranker_model": "BAAI/bge-reranker-v2-m3",
+  "generator_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "embedding_batch_size": 256,
+  "embedding_max_length": 512,
+  "retrieval_top_k": 50,
+  "rerank_top_k": 6,
+  "reranker_batch_size": 64,
+  "generator_batch_size": 4,
+  "generator_max_input_tokens": 6144,
+  "generator_max_new_tokens": 384,
+  "save_every": 25
+}
+

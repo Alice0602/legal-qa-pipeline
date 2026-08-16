@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+legal_qa_work/
+submission.json
+*.zip

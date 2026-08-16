@@ -1,0 +1,10 @@
+torch>=2.4
+transformers>=4.51,<5
+sentence-transformers>=3.4
+accelerate>=1.2
+safetensors>=0.4
+numpy>=1.26,<3
+tqdm>=4.66
+psutil>=5.9
+sentencepiece>=0.2
+
