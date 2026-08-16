@@ -1,7 +1,7 @@
 {
   "embedding_model": "BAAI/bge-m3",
   "reranker_model": "BAAI/bge-reranker-v2-m3",
-  "generator_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "generator_model": "AITeamVN/Vi-Qwen2-3B-RAG",
   "embedding_batch_size": 256,
   "embedding_max_length": 512,
   "retrieval_top_k": 50,
